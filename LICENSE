@@ -1,5 +1,15 @@
 SPDX-License-Identifier: MIT
 
+Project: news-image-20261126 (b84 numbers variant)
+Repository: akbare12/news-26-b84-numbers
+
+This repository holds the b84 numbers-variant entry for the
+news-image-20261126 bounty: a single 1024x1024 image summarising 50 news
+stories from Thursday 26 November 2026 (3 heroes, 10 cards, 37 ALSO items,
+plus a 12-place world map), rendered by gen.py and copied verbatim by
+main.py. The ALSO column tags 25 November events [CL], including the UN
+chief's atrocity-risk warning, so the date check on the image stays honest.
+
 MIT License
 
 Copyright (c) 2026 n1jsCRh53UzsMVn6jQbVKH2wsRCC5YG9emRr3fTw5V7
